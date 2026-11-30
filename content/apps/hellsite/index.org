@@ -1,7 +1,7 @@
 #+TITLE: hellsite.
 #+DESCRIPTION: A native Tumblr client for iPhone, iPad and Mac.
 #+WEIGHT: 6
-#+TAGLINE: Tumblr, native.
+#+TAGLINE: Read and post to Tumblr.
 #+PLATFORMS: iPhone, iPad, Mac
 #+TINT: #2a5bd7
 #+PRIVACY: /privacy/hellsite/
@@ -14,25 +14,27 @@
 #+SHOT_5: https://i.krz.sh/apps/hellsite/screenshots/web/05-explore.jpg?v=1.0.0 | Explore | tags, lists and read later
 #+SHOT_6: https://i.krz.sh/apps/hellsite/screenshots/web/06-compose.jpg?v=1.0.0 | Compose | write a post, queue or draft it
 #+HIGHLIGHT_1: Pick up where you left off | After a day away, one tap takes you back to the last post you read, on any of your devices.
-#+HIGHLIGHT_2: Post from anywhere | Write posts with photos, keep drafts, fill your queue and answer asks.
-#+HIGHLIGHT_3: At home on Apple devices | Widgets, Shortcuts, Handoff, sharing from other apps, and keyboard shortcuts on Mac.
+#+HIGHLIGHT_2: Posting | Write posts with photos, keep drafts, fill your queue and answer asks.
+#+HIGHLIGHT_3: Apple features | Widgets, Shortcuts, Handoff, sharing from other apps, and keyboard shortcuts on Mac.
 
-hellsite. is a Tumblr app for iPhone, iPad and Mac. Read your dashboard, blogs
-and tags; like, reblog and follow; write posts with photos, keep drafts,
-schedule posts in your queue and answer asks. Activity shows your notes and
-new followers, with notifications if you want them.
+/This app is in private beta./
 
-The dashboard is the one Tumblr sends, in the same order. hellsite. remembers
-the last post you read, so after a day away you can jump straight back and
-read up to the newest, and that place follows you from your phone to your Mac.
-Calm mode hides note counts, keeps GIFs and video still until you tap them,
-and holds new posts until you ask for them. Posts with content warnings you
-choose, or from blogs and words you mute, fold away behind a tap.
+hellsite is a Tumblr app for iPhone, iPad and Mac. Read your dashboard, blogs
+and tags, and like, reblog and follow as you go. Write posts with photos, keep
+drafts, schedule posts in your queue and answer asks. Activity shows your notes
+and new followers, with notifications if you want them.
 
-There's a gallery for photo and video posts, a reading view for long text,
-lists that read several blogs as one feed, and a shelf for posts to read
-later. For your own blog there are post stats, a queue planner and a way to
-fix a tag across many posts at once. On iPad and Mac the feed sits next to the
-post you're reading, and each window on Mac can use its own account.
+The app's dashboard is the same as Tumblr's, in the same order. hellsite
+remembers the last post you read, so after a day away you can jump back to it
+and read up to the newest. Your place in the feed syncs between your phone and
+your Mac. Calm mode hides note counts, keeps GIFs and video still until you tap
+them, and holds new posts until you ask for them. Posts with content warnings
+you choose, or from blogs and words you mute, fold away behind a tap.
 
-No ads, no tracking, no account with us. You sign in with Tumblr.
+There's a gallery for photo and video posts, a reading view for long text, lists
+that read several blogs as one feed, and a shelf for posts to read later. For
+your own blog there are post stats, a queue planner and a way to fix a tag
+across many posts at once. On iPad and Mac the feed sits next to the post you're
+reading, and each window on Mac can use its own account.
+
+No ads, no tracking, no account with us. You only need your Tumblr account.

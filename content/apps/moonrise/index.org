@@ -1,15 +1,15 @@
 #+TITLE: Moonrise
 #+DESCRIPTION: The sky tonight, the solar system, the Sun and launches, with a library of 370 pages, for iPhone, iPad and Apple Watch.
 #+WEIGHT: 5
-#+TAGLINE: Night sky, planets, missions.
+#+TAGLINE: A sky map, the solar system, and space launches.
 #+PLATFORMS: iPhone, iPad, Mac, Apple Watch
 #+TINT: #0a1424
 #+ICON: https://i.krz.sh/apps/moonrise/icon.png
 #+HERO: https://i.krz.sh/apps/moonrise/hero.jpg?v=5.8.0.1
 #+APPSTORE: https://apps.apple.com/us/app/moonrise-sky-and-space/id6824081151
 #+PRIVACY: /privacy/moonrise/
-#+HIGHLIGHT_1: Your sky | Stars, planets and the Moon for your place and time, from 3000 BCE to 3000 CE.
-#+HIGHLIGHT_2: Live space | The Sun and solar wind now, aurora alerts, launches, eclipses, satellite passes and the Deep Space Network.
+#+HIGHLIGHT_1: Sky map | Stars, planets and the Moon for your place and time, from 3000 BCE to 3000 CE.
+#+HIGHLIGHT_2: Space weather and launches | The Sun and solar wind now, aurora alerts, launches, eclipses, satellite passes and the Deep Space Network.
 #+HIGHLIGHT_3: Library | 370 pages on planets, moons, stars, constellations, deep-sky objects and spacecraft.
 #+SHOT_1: https://i.krz.sh/apps/moonrise/screenshots/web/01-sky.jpg?v=5.8.0.1 | Sky | the sky where you are
 #+SHOT_2: https://i.krz.sh/apps/moonrise/screenshots/web/02-tonight.jpg?v=5.8.0.1 | Tonight | moon, planets and passes tonight
@@ -20,33 +20,56 @@
 #+SHOT_7: https://i.krz.sh/apps/moonrise/screenshots/web/07-library.jpg?v=5.8.0.1 | Library | a library of 370 pages
 #+SHOT_8: https://i.krz.sh/apps/moonrise/screenshots/web/08-jupiter.jpg?v=5.8.0.1 | Jupiter | every planet and major moon
 
-Moonrise draws the sky above you from real data: about 130,000 stars down to
-magnitude 9, all 88 constellations, the Milky Way, 900 galaxies, clusters and
-nebulae, bright comets, the planets and the Moon at its true phase, with sky
-cultures, guided tours, a horizon you can draw and a red night mode. Hold the
-phone up to see the sky over the camera.
+Moonrise draws the sky for your location and time from star catalog data. Hold
+the phone up to see the sky drawn over the camera view.
 
-The System tab shows the planets, comets and spacecraft from above or in 3D,
-between 1958 and 2050, including Juno, Europa Clipper, JUICE, Psyche, Lucy and
-Parker Solar Probe. The Sun tab shows NASA’s latest images with active regions
-labelled, the solar wind, the coronagraph, NOAA’s solar wind forecast, the
-solar cycle, the aurora forecast and today’s golden and blue hours.
+* Sky
+- About 130,000 stars, down to magnitude 9
+- All 88 constellations, with sky cultures
+- The Milky Way, and 900 galaxies, clusters, and nebulae
+- Bright comets, the planets, and the Moon at its true phase
+- Guided tours, a horizon you can draw, and a red night mode
 
-Events lists the year’s eclipses, meteor showers and planets at their best.
-Eclipses come with local contact times, cloud history along the path, the
-nearest place to see totality, an exposure guide and taps on the wrist from
-Apple Watch. Launches have countdowns on the Lock Screen that update as the
-launch is held or scrubbed, and can start on their own for the rockets and
-providers you follow. Geomagnetic storms, meteor shower nights, satellite
-passes and eclipses can go on the Lock Screen too.
+* Solar system
+The System tab shows the planets, comets, and spacecraft from above or in 3D,
+at any date between 1958 and 2050. Spacecraft include Juno, Europa Clipper,
+JUICE, Psyche, Lucy, and Parker Solar Probe.
 
-The observing log keeps plain-text files and tracks programs such as the
-Messier list. It exports variable star estimates for the AAVSO, comet
-observations for COBS and meteor counts for the IMO. The Library covers the
-solar system, stars, deep-sky objects, spacecraft and rockets. Widgets show
-the Moon, the planets, Kp, the next launch, Voyager 1 and the Sun; the Apple
-Watch app shows the Moon and the planets; Control Center controls open the
-Sky, Sun and Launches tabs.
+* Sun
+The Sun tab shows:
+- NASA's latest images, with active regions labelled
+- The solar wind, the coronagraph, and NOAA's solar wind forecast
+- The solar cycle and the aurora forecast
+- Today's golden and blue hours
 
-No accounts, ads or tracking. Location stays on the device; anything that can
-be computed works offline.
+* Events and launches
+Events lists the year's eclipses, meteor showers, and planets at their best.
+Each eclipse comes with local contact times, cloud history along the path, the
+nearest place to see totality, an exposure guide, and taps on the wrist from
+Apple Watch.
+
+Launches have countdowns on the Lock Screen that update when a launch is held or
+scrubbed. Countdowns can start automatically for the rockets and providers you
+follow. Geomagnetic storms, meteor shower nights, satellite passes, and eclipses
+can also show on the Lock Screen.
+
+* Observing log
+The observing log keeps its entries in plain-text files and tracks observing
+programs such as the Messier list. It exports:
+- Variable star estimates for the AAVSO
+- Comet observations for COBS
+- Meteor counts for the IMO
+
+* Library
+The Library has 370 pages on the solar system, stars, deep-sky objects,
+spacecraft, and rockets.
+
+* Widgets and Apple Watch
+- Widgets for the Moon, the planets, the Kp index, the next launch, Voyager 1,
+  and the Sun
+- An Apple Watch app with the Moon and the planets
+- Control Center controls that open the Sky, Sun, and Launches tabs
+
+* Privacy
+No accounts, ads, or tracking. Your location stays on your device, and anything
+the app can compute on the device works offline.

@@ -9,20 +9,23 @@ your device, apart from the requests an app makes to the service you point it at
 and a small number of named exceptions. Each policy below lists its own.
 
 * This website
-krz.sh is a set of static pages. It sets no cookies and runs no analytics or
-trackers. It is served through Cloudflare, which handles your network (IP)
-address to deliver the pages and protect the site, under the
+krz.sh is a set of static pages. It runs no analytics or trackers, and sets no
+cookies except on the orgstar+ license page, which sets a sign-in cookie that
+expires within 10 minutes. It is served through Cloudflare, which handles your
+network (IP) address to deliver the pages and protect the site, under the
 [[https://www.cloudflare.com/privacypolicy/][Cloudflare privacy policy]].
 
 * Purchases
-*orgstar+ for Mac* is sold by Paddle, the merchant of record. Paddle collects
-your payment and billing details under the
-[[https://www.paddle.com/legal/privacy][Paddle privacy notice]]; we never see
-your card. We receive from Paddle what we need to support the purchase: your
-email address, country, and the transaction. The license key page reads your
-email address and transaction ID from Paddle and puts them in the key, which
-stays on your Mac and is checked there, offline. We keep no database of keys;
-Paddle keeps the purchase record.
+*orgstar+ for the Mac download* comes with sponsoring krz-labs on GitHub
+Sponsors. GitHub takes the payment under the
+[[https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement][GitHub privacy statement]];
+we never see your card. As with any sponsorship, we can see your GitHub username
+and sponsorship tier on GitHub. The license key page signs you in with GitHub,
+with read access to your profile, and asks GitHub whether you sponsor krz-labs.
+The key contains your GitHub username and account ID and is checked on your
+Mac, offline. We keep no database of keys or sign-ins. To renew a monthly key,
+orgstar sends it to krz.sh, which asks GitHub whether the sponsorship is still
+active.
 
 *Purchases in the App Store* are handled by Apple. We don't receive your name,
 email address or payment details, only Apple's sales reports.

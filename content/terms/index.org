@@ -2,47 +2,61 @@
 #+DESCRIPTION: Terms for buying paid features in krz apps, starting with orgstar+.
 #+TEMPLATE: page.html
 
-/last updated: 14 november 2026/
+/last updated: 30 november 2026/
 
 these terms cover paid features in krz apps. the only one today is orgstar+, in
 [[/apps/orgstar/][orgstar]]. "we" means Christian Cleberg, who makes and sells
 krz apps. questions: [[mailto:root@krz.sh][root@krz.sh]].
 
 * what orgstar+ is
-orgstar+ adds running and tangling source blocks; PDF, Word and other export,
-and publishing; encrypted entries; org-roam nodes, daily notes and backlinks;
-widgets, the Apple Watch app and the clock Live Activity; Calendar and Reminders
-in the agenda; and Shortcuts actions. editing, the agenda, capture, clocking,
-tables, search, and HTML and Markdown export stay free.
+orgstar+ adds running and tangling source blocks; PDF, LaTeX, ODT, Word and
+rich-text export, and publishing; encrypting entries (decrypting stays free);
+org-roam nodes, daily notes and backlinks; widgets, the Apple Watch app and the
+clock Live Activity; Calendar and Reminders in the agenda; and Shortcuts
+actions. editing, the agenda, capture, clocking, tables, search, and HTML and
+Markdown export stay free.
 
-| where                      | how                      | price (USD)                                           |
-|----------------------------+--------------------------+-------------------------------------------------------|
-| iPhone and iPad            | in the app, App Store    | $1.99 a month, $19.99 a year, or $39.99 once (lifetime) |
-| Mac                        | license key, from Paddle | $39.99 once                                           |
+| where                                      | how                                    | price (USD)                                             |
+|--------------------------------------------+----------------------------------------+---------------------------------------------------------|
+| iPhone, iPad and the Mac App Store version | in the app, App Store                  | $1.99 a month, $19.99 a year, or $39.99 once (lifetime) |
+| Mac download                               | license key, with a GitHub sponsorship | $60 once, or $5 a month                                 |
 
-the App Store and Paddle checkout show the price in your currency, with any tax
-for where you are.
+the App Store shows the price in your currency, with any tax for where you are.
+one App Store purchase covers iPhone, iPad and the Mac App Store version with
+the same Apple Account.
 
 * who sells it
-- *Mac:* [[https://www.paddle.com][Paddle.com]] is the merchant of record for
-  orgstar+ for Mac. it takes the payment, charges any sales tax or VAT, and
-  issues the receipt. [[https://www.paddle.com/legal/checkout-buyer-terms][Paddle's buyer terms]]
-  apply to the purchase.
-- *iPhone and iPad:* Apple sells orgstar+ through the App Store, under Apple's
+- *Mac download:* orgstar+ comes with sponsoring
+  [[https://github.com/sponsors/krz-labs][krz-labs on GitHub Sponsors]]. GitHub
+  takes the payment and issues the receipt, and
+  [[https://docs.github.com/en/site-policy/github-terms/github-sponsors-additional-terms][GitHub's sponsors terms]]
+  apply to it. you need a GitHub account.
+- *iPhone, iPad and the Mac App Store version:* Apple sells orgstar+ through the
+  App Store, under Apple's
   [[https://www.apple.com/legal/internet-services/itunes/dev/stdeula/][licensed application end user license agreement]].
 
 * the Mac license key
-after checkout you get a license key. it is for your own use, on the Macs you
-use, and it does not expire. please don't share or publish it.
+after sponsoring, sign in with GitHub at
+[[https://krz.sh/apps/orgstar/license][krz.sh/apps/orgstar/license]] to get your
+license key, and enter it in Settings ▸ orgstar+. a key from a $60 one-time
+sponsorship doesn't expire. a key from a $5 monthly sponsorship lasts 40 days,
+and orgstar renews it while the sponsorship is active. the key is for your own
+use, on the Macs you use. please don't share or publish it.
+
+the license key doesn't unlock the Mac App Store version, and an App Store
+purchase doesn't unlock the download version.
 
 * subscriptions
-the monthly and yearly plans on iPhone and iPad renew automatically until you
+the monthly and yearly plans in the App Store renew automatically until you
 cancel them in your Apple Account settings, at least 24 hours before the current
 period ends.
 
+a monthly GitHub sponsorship renews until you cancel it on GitHub. orgstar+
+stays on until the current key expires.
+
 * if you used orgstar before orgstar+
-everyone who installed orgstar before orgstar+ keeps all of its features without
-buying it.
+everyone who installed the iOS app or the Mac download before orgstar+ keeps all
+of its features without buying it.
 
 * refunds
 see the [[/refunds/][refund policy]].
