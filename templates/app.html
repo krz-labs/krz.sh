@@ -4,10 +4,8 @@
 {% block description %}{{ page.keywords.description | default(site.description) }}{% endblock %}
 
 {% block content %}
-<p class="back"><a href="/apps/">&larr; all apps</a></p>
+<p class="back"><a href="/apps/">&larr; All apps</a></p>
 <article class="app"{% if page.keywords.tint %} style="--tint: {{ page.keywords.tint }}"{% endif %}>
-  {% set art_class = "app-art app-hero" %}{% include "partials/app-art.html" %}
-
   <header class="app-head">
     {% include "partials/app-icon.html" %}
     <div class="app-id">
@@ -17,9 +15,15 @@
     </div>
     <div class="app-cta">
       {% include "partials/app-store.html" %}
-      {% if page.keywords.repo %}<a class="btn" href="{{ page.keywords.repo }}">source &rarr;</a>{% endif %}
+      {% if page.keywords.repo %}<a class="btn" href="{{ page.keywords.repo }}">Source</a>{% endif %}
     </div>
   </header>
+
+  {% if page.keywords.hero %}
+  <div class="app-banner">
+    <img src="{{ page.keywords.hero }}" alt="{{ page.title }} preview">
+  </div>
+  {% endif %}
 
   {#- #+HIGHLIGHT_n: is "title | text"; #+SHOT_n: is "src | alt | caption". #}
   {% if page.keywords.highlight_1 %}
@@ -44,9 +48,9 @@
   </div>
 
   <p class="app-foot">
-    {% if page.keywords.appstore %}<a href="{{ page.keywords.appstore }}">app store</a>{% endif %}
-    {% if page.keywords.repo %}<a href="{{ page.keywords.repo }}">source</a>{% endif %}
-    {% if page.keywords.privacy %}<a href="{{ page.keywords.privacy }}">privacy policy</a>{% endif %}
+    {% if page.keywords.appstore %}<a href="{{ page.keywords.appstore }}">App Store</a>{% endif %}
+    {% if page.keywords.repo %}<a href="{{ page.keywords.repo }}">Source</a>{% endif %}
+    {% if page.keywords.privacy %}<a href="{{ page.keywords.privacy }}">Privacy policy</a>{% endif %}
   </p>
 </article>
 {% endblock %}

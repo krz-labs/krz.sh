@@ -10,7 +10,6 @@
 <ul class="app-cards">
   {% for page in pages | selectattr("source", "startingwith", "apps/") | rejectattr("source", "eq", "apps/index.org") | sort(attribute="keywords.weight") %}
   <li class="app-card"{% if page.keywords.tint %} style="--tint: {{ page.keywords.tint }}"{% endif %}>
-    {% include "partials/app-art.html" %}
     <div class="app-card-body">
       {% set icon_class = "app-icon app-icon-sm" %}{% include "partials/app-icon.html" %}
       <div class="app-id">
@@ -20,8 +19,8 @@
       </div>
     </div>
     <p class="app-card-actions">
-      {% if page.keywords.appstore %}<a href="{{ page.keywords.appstore }}">app store</a>{% endif %}
-      <span class="app-card-more" aria-hidden="true">details &rarr;</span>
+      {% if page.keywords.appstore %}<a href="{{ page.keywords.appstore }}">App Store</a>{% endif %}
+      <span class="app-card-more" aria-hidden="true">Details &rarr;</span>
     </p>
   </li>
   {% endfor %}
