@@ -1,7 +1,7 @@
 #+TITLE: orgstar
 #+DESCRIPTION: An Org mode editor and agenda for Mac, iPhone and iPad.
 #+WEIGHT: 4
-#+TAGLINE: Your org files, wherever you are.
+#+TAGLINE: Org mode outside Emacs.
 #+PLATFORMS: Mac, iPhone, iPad
 #+TINT: #5b7a2e
 #+ICON: https://i.krz.sh/apps/orgstar/icon.png
@@ -18,99 +18,109 @@
 #+SHOT_5: https://i.krz.sh/apps/orgstar/screenshots/web/05-capture.jpg | Capture | capture with templates
 #+SHOT_6: https://i.krz.sh/apps/orgstar/screenshots/web/06-search.jpg | Search | search everything
 
-orgstar is a native editor for [[https://orgmode.org][Org mode]] files on the Mac,
-with an app for iPhone and iPad. it reads and writes the same plain-text files
-Emacs does, behaves the way Org does where the two overlap, and leaves every
-byte you didn’t change as it was, so Emacs and your sync tool can work on the
-same folder.
+orgstar is an editor for [[https://orgmode.org][Org mode]] files on Mac, iPhone,
+and iPad. It works alongside Emacs: it reads and writes the same files, behaves
+the way Org does, and leaves every byte you didn't change as it was, so Emacs,
+orgstar, and your sync tool can all work on the same folder.
 
-* why it exists
-Org mode is a plain-text system for notes, tasks and planning, and it
-lives inside Emacs. orgstar is for the times Emacs isn’t there: on a phone, on
-an iPad, or on a Mac where you want a native app. the files stay the source of
-truth. there is no database of your notes, only an index for search and the
-agenda, rebuilt from the files whenever they change.
+* Your files stay yours
+There's no database of your notes and no account. orgstar works on folders you
+choose, in iCloud Drive, a Syncthing folder, or anywhere else, and keeps only an
+index for search and the agenda, rebuilt from the files whenever they change.
+Open the same files in Emacs the next day and nothing has been reformatted.
 
-* what it does
-- edit headings, TODO keywords, priorities, tags, timestamps, lists, tables and
-  source blocks, styled as you type
-- complete as you type from your files, id links and property values, and
-  expand snippets with tab stops
-- see scheduled items, deadlines, habits and calendar events in the agenda
-- capture with Org’s templates, from the app, the share sheet, Shortcuts or
-  org-protocol links
-- clock in and out of entries and read clock reports
-- compute table formulas and tangle source blocks into files
-- export to HTML, Markdown, LaTeX, ODT, PDF, Word and plain text, and publish
-  projects
-- search across file names, headings and text, replace across files, and
-  rename a tag or TODO keyword everywhere
-- check files with org-lint's rules
-- encrypt entries tagged =crypt= and whole =.org.gpg= files, readable by Emacs
-  and gpg, and unlock saved passphrases with Face ID or Touch ID if you choose
-- see a file's recovery versions and git commits in one history
-- pick up the open file where you left it with Handoff between Mac, iPhone and
-  iPad
-- present a file one heading at a time, full screen, or export it as reveal.js
-  slides
-- print a file, a subtree, the selection or the agenda
-- review flashcards in org-fc's format, with a widget for the cards due and
-  review on Apple Watch
-- insert citations from your bibliography, follow them to their entries, and
-  open Zotero links
-- use org-roam aliases, refs and tags, and capture new nodes and daily notes
-  with templates
-- open Markdown and plain-text files beside your org files, Denote notes
-  included
-- run JavaScript and Python blocks with nothing else installed
-- write your own commands in JavaScript and run them from keys, the command
-  palette, or after a TODO changes
-- let Shortcuts and other apps capture, clock and read your agenda through
-  =orgstar://= links
+* What it does
+- *Editor.* Headings, TODO keywords, priorities, tags, timestamps, links, lists,
+  tables, and source blocks, styled as you type. Folding, structure editing, and
+  Emacs, Mac, or Doom (Vim) keys.
+- *Agenda.* Scheduled items, deadlines, and timestamps from all your files, by
+  day, with habits and Calendar events. On the Mac, a board shows entries as a
+  table or as kanban columns.
+- *Capture.* Capture templates as in Org, from a global shortcut, the share
+  sheet, Shortcuts, widgets, or =org-protocol://= links, so existing browser
+  bookmarklets work unchanged.
+- *Clocking.* Clock in and out of entries, with clock reports and a Live
+  Activity on iPhone.
+- *Tables.* Aligned as you type, with =#+TBLFM= formulas.
+- *Code blocks.* Run source blocks and tangle them into files, as
+  =org-babel-tangle= does.
+- *Export.* HTML, Markdown, PDF, Word, RTF, ODT, iCalendar, LaTeX, and ASCII
+  built in. The Mac download also exports PDF through LaTeX, and more through
+  Emacs when it's installed.
+- *Search.* Across file names, headings, and text, plus Spotlight and Quick Look
+  previews of =.org= files.
 
-* on the Mac
-the Mac app adds Emacs, Mac and Doom (Vim) keys, keyboard macros, a command
-palette, a board view, Babel for more languages, export through Emacs when
-it is installed, and import from Markdown files and Obsidian vaults. get it from the
-[[https://apps.apple.com/us/app/orgstar-org-mode-agenda/id6821552018][Mac App Store]],
-or install the download version, which can also commit your folders to git as
-you save and adds an =orgstar= command for the agenda, capture, clocking and
-export in Terminal, with Homebrew:
+It also handles encrypted entries, org-roam nodes and daily notes, flashcards in
+org-fc's format, citations, org-lint checks, presenting and printing, a file
+history from recovery versions and git, Handoff between devices, Markdown and
+Denote files, and commands you write in JavaScript. The
+[[https://orgstar.krz.sh/][manual]] documents every feature.
+
+* Coming from Emacs
+Settings ▸ General ▸ Import from Emacs reads an existing Emacs or Doom
+configuration and carries over its org settings, folders, capture templates, key
+bindings, and agenda views. Settings are plain files under =~/.config/orgstar/=,
+so they can sit in your dotfiles next to your Emacs configuration. The App Store
+version keeps its settings in its own container until you choose that folder in
+Settings ▸ General ▸ Choose Configuration Folder….
+
+* Get it
+The Mac app (macOS 26 or later) comes in two versions. Keep only one of them
+installed.
+
+- *Mac App Store.* Runs in the App Sandbox and starts no other programs. Emacs
+  Lisp, JavaScript, Python, calc, sqlite, dot, and mermaid blocks run built in,
+  and nothing is handed to Emacs. Folders outside the ones you add need your
+  permission once. Get it from the
+  [[https://apps.apple.com/us/app/orgstar-org-mode-agenda/id6821552018][Mac App Store]].
+- *Download.* Signed with a Developer ID and notarized. It runs code blocks in
+  any language installed on the Mac, hands the tables and exports orgstar can't
+  do itself to Emacs, commits your folders to git as you save, adds an =orgstar=
+  command for Terminal, and updates itself. Install it with Homebrew, or download
+  the DMG from [[https://files.krz.sh/orgstar/][files.krz.sh/orgstar]]:
 
 #+begin_src sh
 brew tap krz-labs/tap
 brew install --cask orgstar
 #+end_src
 
+The manual's [[https://orgstar.krz.sh/install.html][install page]] lists the
+differences between the two and how to move settings between them.
+
+The iPhone and iPad app (iOS 26 or later), with its Apple Watch app, is on the
+[[https://apps.apple.com/us/app/orgstar-org-mode-agenda/id6821552018][App Store]].
+It has Home Screen and Lock Screen widgets and syncs git folders through Working
+Copy. On iPad it adds a sidebar, the menu bar, keyboard shortcuts, and
+presenting to an external display.
+
 * orgstar+
-editing, the agenda, capture, clocking, tables, search, and HTML and Markdown
-export are free. orgstar+ adds running and tangling source blocks; PDF, Word and
-other export, and publishing; encrypted entries; org-roam nodes and backlinks;
-widgets, the Apple Watch app and the clock Live Activity; Calendar and
-Reminders in the agenda; and Shortcuts actions and =orgstar://= links that
-capture or clock.
+Editing, the agenda, capture, clocking, tables, search, and HTML and Markdown
+export are free.
 
-- iPhone and iPad: $1.99 a month, $19.99 a year, or $39.99 once, in the app
-- Mac App Store: the same purchase as on iPhone and iPad
-- Mac download: $39.99 once, for a license key
+orgstar+ is a subscription or one-time purchase that adds running and tangling
+source blocks; PDF, LaTeX, ODT, Word, and rich-text export and publishing;
+encrypting entries (decrypting stays free); org-roam nodes, daily notes, and
+backlinks; widgets, the Apple Watch app, and the clock Live Activity; Calendar
+and Reminders in the agenda; and Shortcuts actions.
 
-prices are in US dollars; checkout shows your currency and any tax. if you
-installed orgstar before orgstar+, it's included. see the
-[[/terms/][terms]] and [[/refunds/][refund policy]].
+- iPhone, iPad, and the Mac App Store version: in the app, $1.99 a month, $19.99
+  a year, or $39.99 once. One purchase covers all three with the same Apple
+  Account.
+- Mac download: by [[https://github.com/sponsors/krz-labs][sponsoring on GitHub]],
+  $60 once for a license key that doesn't expire, or $5 a month for a key
+  orgstar renews while you sponsor. Sign in with GitHub at
+  [[https://krz.sh/apps/orgstar/license][krz.sh/apps/orgstar/license]] for the
+  key and enter it in Settings ▸ orgstar+.
 
-* on iPhone and iPad
-the iOS app has the editor, agenda, capture, search, clocking, reminders,
-export and tangling, plus Home Screen and Lock Screen widgets and a Live
-Activity for the running clock, and presents to an external display from
-iPad. every screen has the same Commands list, the
-key bar above the keyboard is yours to arrange, and on iPad there's a sidebar,
-the menu bar and keyboard shortcuts. it works on folders you choose in
-iCloud Drive or another app’s storage, such as a Syncthing folder, and syncs git
-folders through Working Copy.
+Anyone who installed the iOS app or the Mac download before orgstar+ keeps every
+feature without buying it.
 
-* the manual
-every feature is documented in the
-[[https://files.krz.sh/orgstar/][orgstar manual]].
+On iPhone and iPad you can also leave a one-time tip in Settings ▸ About
+orgstar, and in the Mac App Store version in Settings ▸ orgstar+. Tips don't
+unlock anything.
 
-* no analytics, no ads, no SDKs
-no accounts, no tracking, no third-party SDKs. your notes stay in your folders.
+Prices are in US dollars. See the [[/terms/][terms]] and
+[[/refunds/][refund policy]].
+
+* Privacy
+No accounts, tracking, or third-party SDKs. Your notes stay in your folders.
