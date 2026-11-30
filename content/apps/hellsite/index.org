@@ -37,4 +37,5 @@ your own blog there are post stats, a queue planner and a way to fix a tag
 across many posts at once. On iPad and Mac the feed sits next to the post you're
 reading, and each window on Mac can use its own account.
 
-No ads, no tracking, no account with us. You only need your Tumblr account.
+The app has no ads or tracking and needs no account with us, only your Tumblr
+account.
