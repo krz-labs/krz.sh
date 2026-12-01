@@ -399,8 +399,8 @@ a.app-row:hover .app-row-go { color: var(--fg); }
 
 @media (max-width: 680px) {
   .app-head { flex-wrap: wrap; align-items: flex-start; gap: 14px; }
-  .app-icon { width: 68px; height: 68px; }
-  .app-icon.app-icon-mono { font-size: 36px; }
+  .app-head .app-icon { width: 68px; height: 68px; }
+  .app-head .app-icon.app-icon-mono { font-size: 36px; }
   .app-cta { flex-basis: 100%; margin-top: 4px; }
   .shots figure { width: 60vw; }
 }
